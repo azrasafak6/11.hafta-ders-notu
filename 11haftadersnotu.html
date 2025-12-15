@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Sayfa 4'e Bölünmüş Kart</title>
+<style>
+    .kutu {
+        display: flex;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .resim {
+        width: 25%;
+        height: 100%;
+        background-color: rgb(72, 2, 2);
+        padding: 2px;
+        border: 2px solid rgb(177, 109, 14);
+        display: flex;
+        flex-direction: column;
+        box-sizing: border-box;
+    }
+
+    .img {
+        width: 100%;
+        height: 50%;
+    }
+
+    .baslık {
+        width: 100%;
+        height: 30%;
+        background-color: rgb(236, 75, 137);
+    }
+
+    .yazi {
+        width: 100%;
+        height: 20%;
+        background-color: #62fd37;
+    }
+
+    .baslık h3 {
+        margin: 2px;
+        text-align: center;
+    }
+
+    .yazi p {
+        font-size: 12px;
+        padding: 5px;
+        text-align: justify;
+    }
+</style>
+</head>
+<body>
+
+<div class="kutu">
+
+    <div class="resim">
+        <img src="harrypasta.jpg" class="img">
+        <div class="baslık"><h3>Harry pastası</h3></div>
+        <div class="yazi"><p>Hadrig'in harrye yaptığı doğum günü pastası.</p></div>
+    </div>
+
+    <div class="resim">
+        <img src="hadwig.jpg" class="img">
+        <div class="baslık"><h3>Harry potter baykuşu</h3></div>
+        <div class="yazi"><p>Harry potter yol arkadaşıdır.</p></div>
+    </div>
+
+    <div class="resim">
+        <img src="hogwartsfoto.jpg" class="img">
+        <div class="baslık"><h3>Harry Potter'ın okulu</h3></div>
+        <div class="yazi"><p>Harry potter'ın okuduğu okuldur.</p></div>
+    </div>
+
+    <div class="resim">
+        <img src="harryharmonyron.jpg" class="img">
+        <div class="baslık"><h3>Harry ve arkadaşları</h3></div>
+        <div class="yazi"><p>Harry'nin okul arkadaşlarıdır.</p></div>
+    </div>
+
+</div>
+
+</body>
+</html>
